@@ -1,0 +1,19 @@
+{
+  "customer_id": "CUST-DEMO-001",
+  "signup_months_ago": 18,
+  "plan": "pro",
+  "monthly_spend": 420.0,
+  "seats": 9,
+  "support_tickets_90d": 8,
+  "usage_days_30d": 9,
+  "logins_30d": 28,
+  "feature_adoption_score": 0.42,
+  "nps_score": 3,
+  "invoices_late_12m": 3,
+  "contract_type": "monthly",
+  "region": "APAC",
+  "discount_pct": 12.0,
+  "expansion_mrr_90d": 0.0,
+  "last_login_days": 14
+}
+

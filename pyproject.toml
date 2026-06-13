@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "saas-churn-clv"
+version = "1.0.0"
+description = "End-to-end SaaS churn prediction and customer lifetime value pipeline"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "pandas>=2.0,<4",
+]
+
+[project.scripts]
+saas-churn-clv = "run_pipeline:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["run_pipeline"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
